@@ -1,0 +1,16 @@
+# Credenciais
+*.json
+!db/analises_consolidadas.json
+!db/projetos_pai_tinydb.json
+!downloads_emendas/2025/emendas_2025.json
+
+# Dados grandes
+db/emendas_tinydb.json
+db/analises_gemini_jabutis_tinydb*.json
+
+# Arquivos de configuração com segredos
+config.json
+credentials.json
+*.key
+*.pem
+*.p12
